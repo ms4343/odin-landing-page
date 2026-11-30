@@ -24,3 +24,43 @@
     gap: 15px;
     margin-right: 200px;
 }
+
+.hero {
+    background-color: #1F2937;
+    display: flex;
+    align-items: center;
+    gap: 10%;
+}
+
+.hero-text-and-button {
+    padding: 40px;
+    margin-left: 170px;
+    margin-top: 40px;
+}
+
+.hero-main-text {
+    font-size: 54px;
+    color:#F9FAF8;
+}
+
+.hero-secondary-text {
+    font-size: 18px;
+    color:#E5E7EB;
+}
+
+.sign-up-button {
+    background-color: #3882F6;
+    border: 0;
+    border-radius: 10px;
+    font-size: 20px;
+    color: #E5E7EB;
+    padding: 5px 34px;
+    margin-bottom: 40px;
+}
+
+.hero-image {
+    padding: 100px 300px;
+    background-color: lightslategray;
+    margin-right: 15%;
+    color:#E5E7EB
+}
