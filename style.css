@@ -159,3 +159,13 @@
     font-size: 20px;
     font-weight: 500;
 }
+
+.footer {
+    background-color: #1F2937;
+    padding: 30px;
+}
+
+.footer-text {
+    color: #E5E7EB;
+    text-align: center;
+}
