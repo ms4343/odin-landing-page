@@ -125,3 +125,37 @@
     font-weight: 800;
     font-style: normal;
 }
+
+.cta-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: #3882F6;
+    border-radius: 10px;
+    height: 150px;
+    align-items: center;
+    margin: 100px;
+    margin-left: 300px;
+    margin-right: 300px;
+    gap: 25%;
+}
+
+.cta-text {
+    color: #E5E7EB;
+}
+
+.cta-main-text {
+    font-weight: 800;
+    font-size: 25px;
+}
+
+.cta-sign-up {
+    background-color: transparent;
+    color: #E5E7EB;
+    border: 2px solid white;
+    border-radius: 10px;
+    width: 150px;
+    height: 40px;
+    font-size: 20px;
+    font-weight: 500;
+}
