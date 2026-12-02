@@ -102,3 +102,26 @@
     width: 150px;
     text-align: center;
 }
+
+.quote-section {
+    background-color: #E5E7EB;
+}
+
+.quote {
+    padding: 250px;
+    display: flex;
+    flex-direction: column;
+    font-style: italic;
+}
+
+.quote-text {
+    font-style: italic;
+    font-weight: 200;
+    font-size: 56px;
+}
+
+.quote-attribution {
+    text-align: end;
+    font-weight: 800;
+    font-style: normal;
+}
